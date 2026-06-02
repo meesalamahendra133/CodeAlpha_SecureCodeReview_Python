@@ -1,3 +1,13 @@
+<div align="center">
+
+# 🔒 CodeAlpha Task 3: Secure Code Review
+
+[![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
+[![Security Review](https://img.shields.io/badge/Security-Review-red)](https://github.com)
+[![Vulnerabilities](https://img.shields.io/badge/Vulnerabilities-8-orange)](https://github.com)
+[![CodeAlpha](https://img.shields.io/badge/CodeAlpha-Internship-green)](https://codealpha.com)
+
+</div>
 \# 🔒 CodeAlpha Task 3: Secure Code Review
 
 
